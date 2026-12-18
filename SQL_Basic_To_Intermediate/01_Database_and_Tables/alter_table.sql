@@ -1,0 +1,4 @@
+ALTER TABLE employees ADD COLUMN IF NOT EXISTS phone_number VARCHAR(25);
+ALTER TABLE employees ADD COLUMN IF NOT EXISTS employment_status VARCHAR(20) NOT NULL DEFAULT 'Active';
+ALTER TABLE employees ALTER COLUMN phone_number TYPE VARCHAR(30);
+ALTER TABLE employees DROP COLUMN IF EXISTS phone_number;
